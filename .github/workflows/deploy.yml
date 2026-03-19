@@ -1,7 +1,7 @@
 name: Deploy to Pages 📰
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -27,7 +27,7 @@ jobs:
       - name: Install node
         uses: actions/setup-node@v6
         with:
-          node-version: 20
+          node-version: 22
           cache: pnpm
 
       - name: Setup Pages
@@ -38,14 +38,14 @@ jobs:
 
       - name: Lint
         run: pnpm run lint
-# @todo fix this
-#      - name: Typecheck
-#        run: pnpm run typecheck
 
       - name: Build
         env:
-          BASE_PATH: '/templates-dashboard-vue/'
+          BASE_PATH: "/templates-dashboard-vue/"
         run: pnpm exec vite build --base=${{ env.BASE_PATH }}
+
+      - name: Typecheck
+        run: pnpm run typecheck
 
       - name: Copy index.html to 404.html for SPA fallback
         run: cp dist/index.html dist/404.html
