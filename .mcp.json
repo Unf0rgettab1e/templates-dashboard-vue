@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "b24-jssdk": {
+      "type": "http",
+      "url": "https://b24js.bx-shef.by/b24jssdk/mcp"
+    },
+    "b24-ui": {
+      "type": "http",
+      "url": "https://b24ui.bx-shef.by/mcp"
+    },
+    "b24-rest-api": {
+      "type": "http",
+      "url": "https://mcp-dev.bitrix24.tech/mcp"
+    }
+  }
+}
