@@ -11,6 +11,53 @@
         "title": "See new deals",
         "line1": "Remove user"
       }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Deal #{id}"
+      },
+      "sections": {
+        "basicInfo": "Basic Information",
+        "contacts": "Contacts",
+        "responsible": "Responsible Persons",
+        "dates": "Dates",
+        "additionalInfo": "Additional Information"
+      },
+      "labels": {
+        "title": "Title",
+        "amount": "Amount",
+        "stage": "Stage",
+        "probability": "Probability",
+        "category": "Category",
+        "type": "Type",
+        "contact": "Contact",
+        "company": "Company",
+        "lead": "Lead",
+        "assignedTo": "Assigned To",
+        "createdBy": "Created By",
+        "modifiedBy": "Modified By",
+        "beginDate": "Begin Date",
+        "closeDate": "Close Date",
+        "dateCreate": "Created Date",
+        "dateModify": "Modified Date",
+        "source": "Source",
+        "description": "Description",
+        "notClosed": "Not closed"
+      },
+      "buttons": {
+        "back": "Back",
+        "edit": "Edit",
+        "backToList": "Back to List"
+      },
+      "loading": "Loading deal details...",
+      "error": {
+        "title": "Error loading deal",
+        "retry": "Try again"
+      },
+      "notFound": {
+        "title": "Deal not found",
+        "message": "Deal with ID {id} not found"
+      }
     }
   }
 }

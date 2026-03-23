@@ -11,6 +11,53 @@
         "title": "查看新交易",
         "line1": "移除使用者"
       }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "交易 #{id}"
+      },
+      "sections": {
+        "basicInfo": "基本資訊",
+        "contacts": "聯絡人",
+        "responsible": "負責人",
+        "dates": "日期",
+        "additionalInfo": "額外資訊"
+      },
+      "labels": {
+        "title": "標題",
+        "amount": "金額",
+        "stage": "階段",
+        "probability": "機率",
+        "category": "類別",
+        "type": "類型",
+        "contact": "聯絡人",
+        "company": "公司",
+        "lead": "潛在客戶",
+        "assignedTo": "指派給",
+        "createdBy": "建立者",
+        "modifiedBy": "修改者",
+        "beginDate": "開始日期",
+        "closeDate": "結束日期",
+        "dateCreate": "建立日期",
+        "dateModify": "修改日期",
+        "source": "來源",
+        "description": "描述",
+        "notClosed": "未結束"
+      },
+      "buttons": {
+        "back": "返回",
+        "edit": "編輯",
+        "backToList": "返回列表"
+      },
+      "loading": "正在載入交易詳細資料...",
+      "error": {
+        "title": "載入交易時發生錯誤",
+        "retry": "重試"
+      },
+      "notFound": {
+        "title": "找不到交易",
+        "message": "找不到 ID 為 {id} 的交易"
+      }
     }
   }
 }

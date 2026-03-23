@@ -8,8 +8,55 @@
         "main": "Aggiungi Utente"
       },
       "message": {
-        "title": "Vedi nuovi affari",
+        "title": "Vedi nuove trattative",
         "line1": "Rimuovi utente"
+      }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Trattativa #{id}"
+      },
+      "sections": {
+        "basicInfo": "Informazioni di Base",
+        "contacts": "Contatti",
+        "responsible": "Persone Responsabili",
+        "dates": "Date",
+        "additionalInfo": "Informazioni Aggiuntive"
+      },
+      "labels": {
+        "title": "Titolo",
+        "amount": "Importo",
+        "stage": "Fase",
+        "probability": "Probabilità",
+        "category": "Categoria",
+        "type": "Tipo",
+        "contact": "Contatto",
+        "company": "Azienda",
+        "lead": "Lead",
+        "assignedTo": "Assegnato a",
+        "createdBy": "Creato da",
+        "modifiedBy": "Modificato da",
+        "beginDate": "Data di Inizio",
+        "closeDate": "Data di Chiusura",
+        "dateCreate": "Data di Creazione",
+        "dateModify": "Data di Modifica",
+        "source": "Fonte",
+        "description": "Descrizione",
+        "notClosed": "Non chiusa"
+      },
+      "buttons": {
+        "back": "Indietro",
+        "edit": "Modifica",
+        "backToList": "Torna all'Elenco"
+      },
+      "loading": "Caricamento dettagli trattativa...",
+      "error": {
+        "title": "Errore nel caricamento della trattativa",
+        "retry": "Riprova"
+      },
+      "notFound": {
+        "title": "Trattativa non trovata",
+        "message": "Trattativa con ID {id} non trovata"
       }
     }
   }

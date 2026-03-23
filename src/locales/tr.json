@@ -8,8 +8,55 @@
         "main": "Kullanıcı Ekle"
       },
       "message": {
-        "title": "Yeni teklifleri gör",
+        "title": "Yeni anlaşmaları gör",
         "line1": "Kullanıcıyı kaldır"
+      }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Anlaşma #{id}"
+      },
+      "sections": {
+        "basicInfo": "Temel Bilgiler",
+        "contacts": "İletişim",
+        "responsible": "Sorumlu Kişiler",
+        "dates": "Tarihler",
+        "additionalInfo": "Ek Bilgiler"
+      },
+      "labels": {
+        "title": "Başlık",
+        "amount": "Tutar",
+        "stage": "Aşama",
+        "probability": "Olasılık",
+        "category": "Kategori",
+        "type": "Tür",
+        "contact": "İletişim",
+        "company": "Şirket",
+        "lead": "Potansiyel Müşteri",
+        "assignedTo": "Atanan Kişi",
+        "createdBy": "Oluşturan",
+        "modifiedBy": "Düzenleyen",
+        "beginDate": "Başlangıç Tarihi",
+        "closeDate": "Kapanış Tarihi",
+        "dateCreate": "Oluşturulma Tarihi",
+        "dateModify": "Düzenlenme Tarihi",
+        "source": "Kaynak",
+        "description": "Açıklama",
+        "notClosed": "Kapanmadı"
+      },
+      "buttons": {
+        "back": "Geri",
+        "edit": "Düzenle",
+        "backToList": "Listeye Dön"
+      },
+      "loading": "Anlaşma detayları yükleniyor...",
+      "error": {
+        "title": "Anlaşma yüklenirken hata",
+        "retry": "Tekrar dene"
+      },
+      "notFound": {
+        "title": "Anlaşma bulunamadı",
+        "message": "{id} ID'li anlaşma bulunamadı"
       }
     }
   }

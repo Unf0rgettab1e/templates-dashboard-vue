@@ -132,6 +132,7 @@ export async function fetchDealsInRange(
           amount: row.opportunity,
           currencyId: row.currencyId,
           editPath: b24.slider.getUrl(`/crm/deal/details/${row.id}/`).toString(),
+          detailsPath: `/deal/${row.id}`,
         })
       })
 

@@ -11,6 +11,53 @@
         "title": "Voir les nouvelles affaires",
         "line1": "Supprimer l'utilisateur"
       }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Affaire #{id}"
+      },
+      "sections": {
+        "basicInfo": "Informations de base",
+        "contacts": "Contacts",
+        "responsible": "Personnes responsables",
+        "dates": "Dates",
+        "additionalInfo": "Informations supplémentaires"
+      },
+      "labels": {
+        "title": "Titre",
+        "amount": "Montant",
+        "stage": "Étape",
+        "probability": "Probabilité",
+        "category": "Catégorie",
+        "type": "Type",
+        "contact": "Contact",
+        "company": "Société",
+        "lead": "Piste",
+        "assignedTo": "Assigné à",
+        "createdBy": "Créé par",
+        "modifiedBy": "Modifié par",
+        "beginDate": "Date de début",
+        "closeDate": "Date de clôture",
+        "dateCreate": "Date de création",
+        "dateModify": "Date de modification",
+        "source": "Source",
+        "description": "Description",
+        "notClosed": "Non clôturé"
+      },
+      "buttons": {
+        "back": "Retour",
+        "edit": "Modifier",
+        "backToList": "Retour à la liste"
+      },
+      "loading": "Chargement des détails de l'affaire...",
+      "error": {
+        "title": "Erreur de chargement de l'affaire",
+        "retry": "Réessayer"
+      },
+      "notFound": {
+        "title": "Affaire non trouvée",
+        "message": "L'affaire avec l'ID {id} n'a pas été trouvée"
+      }
     }
   }
 }

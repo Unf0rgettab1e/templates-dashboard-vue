@@ -8,8 +8,55 @@
         "main": "Dodaj użytkownika"
       },
       "message": {
-        "title": "Zobacz nowe oferty",
+        "title": "Zobacz nowe transakcje",
         "line1": "Usuń użytkownika"
+      }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Transakcja #{id}"
+      },
+      "sections": {
+        "basicInfo": "Podstawowe informacje",
+        "contacts": "Kontakty",
+        "responsible": "Osoby odpowiedzialne",
+        "dates": "Daty",
+        "additionalInfo": "Informacje dodatkowe"
+      },
+      "labels": {
+        "title": "Tytuł",
+        "amount": "Kwota",
+        "stage": "Etap",
+        "probability": "Prawdopodobieństwo",
+        "category": "Kategoria",
+        "type": "Typ",
+        "contact": "Kontakt",
+        "company": "Firma",
+        "lead": "Lead",
+        "assignedTo": "Przypisane do",
+        "createdBy": "Utworzone przez",
+        "modifiedBy": "Zmodyfikowane przez",
+        "beginDate": "Data rozpoczęcia",
+        "closeDate": "Data zamknięcia",
+        "dateCreate": "Data utworzenia",
+        "dateModify": "Data modyfikacji",
+        "source": "Źródło",
+        "description": "Opis",
+        "notClosed": "Nie zamknięte"
+      },
+      "buttons": {
+        "back": "Wstecz",
+        "edit": "Edytuj",
+        "backToList": "Powrót do listy"
+      },
+      "loading": "Ładowanie szczegółów transakcji...",
+      "error": {
+        "title": "Błąd ładowania transakcji",
+        "retry": "Spróbuj ponownie"
+      },
+      "notFound": {
+        "title": "Transakcja nie znaleziona",
+        "message": "Transakcja o ID {id} nie została znaleziona"
       }
     }
   }

@@ -8,8 +8,55 @@
         "main": "Benutzer hinzufügen"
       },
       "message": {
-        "title": "Neue Angebote ansehen",
+        "title": "Neue Deals ansehen",
         "line1": "Benutzer entfernen"
+      }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Deal #{id}"
+      },
+      "sections": {
+        "basicInfo": "Grundinformationen",
+        "contacts": "Kontakte",
+        "responsible": "Verantwortliche Personen",
+        "dates": "Termine",
+        "additionalInfo": "Zusätzliche Informationen"
+      },
+      "labels": {
+        "title": "Titel",
+        "amount": "Betrag",
+        "stage": "Phase",
+        "probability": "Wahrscheinlichkeit",
+        "category": "Kategorie",
+        "type": "Typ",
+        "contact": "Kontakt",
+        "company": "Unternehmen",
+        "lead": "Lead",
+        "assignedTo": "Zugewiesen an",
+        "createdBy": "Erstellt von",
+        "modifiedBy": "Geändert von",
+        "beginDate": "Startdatum",
+        "closeDate": "Abschlussdatum",
+        "dateCreate": "Erstellungsdatum",
+        "dateModify": "Änderungsdatum",
+        "source": "Quelle",
+        "description": "Beschreibung",
+        "notClosed": "Nicht abgeschlossen"
+      },
+      "buttons": {
+        "back": "Zurück",
+        "edit": "Bearbeiten",
+        "backToList": "Zurück zur Liste"
+      },
+      "loading": "Lade Deal-Details...",
+      "error": {
+        "title": "Fehler beim Laden des Deals",
+        "retry": "Erneut versuchen"
+      },
+      "notFound": {
+        "title": "Deal nicht gefunden",
+        "message": "Deal mit der ID {id} wurde nicht gefunden"
       }
     }
   }

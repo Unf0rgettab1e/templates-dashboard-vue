@@ -11,6 +11,53 @@
         "title": "Переглянути нові угоди",
         "line1": "Видалити користувача"
       }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Угода #{id}"
+      },
+      "sections": {
+        "basicInfo": "Основна інформація",
+        "contacts": "Контакти",
+        "responsible": "Відповідальні особи",
+        "dates": "Дати",
+        "additionalInfo": "Додаткова інформація"
+      },
+      "labels": {
+        "title": "Назва",
+        "amount": "Сума",
+        "stage": "Стадія",
+        "probability": "Ймовірність",
+        "category": "Категорія",
+        "type": "Тип",
+        "contact": "Контакт",
+        "company": "Компанія",
+        "lead": "Лід",
+        "assignedTo": "Відповідальний",
+        "createdBy": "Створив",
+        "modifiedBy": "Змінив",
+        "beginDate": "Дата початку",
+        "closeDate": "Дата закриття",
+        "dateCreate": "Дата створення",
+        "dateModify": "Дата зміни",
+        "source": "Джерело",
+        "description": "Опис",
+        "notClosed": "Не закрита"
+      },
+      "buttons": {
+        "back": "Назад",
+        "edit": "Редагувати",
+        "backToList": "Назад до списку"
+      },
+      "loading": "Завантаження деталей угоди...",
+      "error": {
+        "title": "Помилка завантаження угоди",
+        "retry": "Спробувати знову"
+      },
+      "notFound": {
+        "title": "Угоду не знайдено",
+        "message": "Угоду з ID {id} не знайдено"
+      }
     }
   }
 }

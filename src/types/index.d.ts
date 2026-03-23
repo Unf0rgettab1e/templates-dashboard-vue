@@ -51,6 +51,26 @@ export interface Sale {
   currencyId: string
   stageSemanticId: Semantic
   editPath?: string
+  detailsPath?: string
+}
+
+export interface DealDetails extends Sale {
+  stageId: string
+  categoryId: string
+  typeId: string
+  probability: number
+  assignedById: number
+  assignedByName: string
+  contactId: number
+  companyId: number
+  leadId: number
+  description: string
+  dateCreate: string
+  dateModify: string
+  createdById: number
+  modifiedById: number
+  sourceId: string
+  sourceDescription: string
 }
 
 export interface Notification {

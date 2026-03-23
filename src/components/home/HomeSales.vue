@@ -1,12 +1,17 @@
 <script setup lang="ts">
 import type { TableColumn } from '@bitrix24/b24ui-nuxt'
 import type { TableMeta, Row } from '@tanstack/vue-table'
-import { h, resolveComponent } from 'vue'
+import { h, resolveComponent, computed } from 'vue'
+import { useRouter } from 'vue-router'
+import { useB24 } from '../../composables/useB24'
 import { useDealStats } from '../../composables/useDealStats'
 import type { Sale } from '../../types'
 import ChevronDownLIcon from '@bitrix24/b24icons-vue/outline/ChevronDownLIcon'
 
 const { salesData, isLoading, formatCurrency, formatDateTimeShort, openDeal } = useDealStats()
+const b24Instance = useB24()
+const isUseB24 = computed(() => b24Instance.isInit())
+const router = useRouter()
 const B24Badge = resolveComponent('B24Badge')
 const B24Button = resolveComponent('B24Button')
 const B24Link = resolveComponent('B24Link')
@@ -69,16 +74,30 @@ const columns: TableColumn<Sale>[] = [
     accessorKey: 'title',
     header: 'Title',
     cell: ({ row }) => {
-      if (typeof row.original.editPath === 'undefined') {
-        return row.original.title
+      // Determine target path: details page for standalone mode, slider for frame mode
+      const detailsPath = row.original.detailsPath || `/deal/${row.original.id}`
+
+      // If in Bitrix24 frame and editPath exists, open slider
+      if (isUseB24.value && row.original.editPath) {
+        return h(B24Link, {
+          to: row.original.editPath,
+          isAction: true,
+          onClick: (e: Event) => {
+            e.preventDefault()
+            openDeal(row.original)
+          },
+        }, {
+          default: () => row.original.title
+        })
       }
 
+      // Otherwise navigate to details page
       return h(B24Link, {
-        to: row.original.editPath,
-        isAction: true,
+        to: detailsPath,
+        isAction: false,
         onClick: (e: Event) => {
           e.preventDefault()
-          openDeal(row.original)
+          router.push(detailsPath)
         },
       }, {
         default: () => row.original.title

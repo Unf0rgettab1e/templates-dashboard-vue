@@ -40,6 +40,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/deal/[id]': RouteRecordInfo<
+      '/deal/[id]',
+      '/deal/:id',
+      { id: ParamValue<true> },
+      { id: ParamValue<false> },
+      | never
+    >,
     '/inbox': RouteRecordInfo<
       '/inbox',
       '/inbox',
@@ -107,6 +114,12 @@ declare module 'vue-router/auto-routes' {
     'src/pages/customers.vue': {
       routes:
         | '/customers'
+      views:
+        | never
+    }
+    'src/pages/deal/[id].vue': {
+      routes:
+        | '/deal/[id]'
       views:
         | never
     }

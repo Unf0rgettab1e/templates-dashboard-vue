@@ -11,6 +11,53 @@
         "title": "Ver nuevos tratos",
         "line1": "Eliminar usuario"
       }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Trato #{id}"
+      },
+      "sections": {
+        "basicInfo": "Información Básica",
+        "contacts": "Contactos",
+        "responsible": "Personas Responsables",
+        "dates": "Fechas",
+        "additionalInfo": "Información Adicional"
+      },
+      "labels": {
+        "title": "Título",
+        "amount": "Cantidad",
+        "stage": "Etapa",
+        "probability": "Probabilidad",
+        "category": "Categoría",
+        "type": "Tipo",
+        "contact": "Contacto",
+        "company": "Empresa",
+        "lead": "Lead",
+        "assignedTo": "Asignado A",
+        "createdBy": "Creado Por",
+        "modifiedBy": "Modificado Por",
+        "beginDate": "Fecha de Inicio",
+        "closeDate": "Fecha de Cierre",
+        "dateCreate": "Fecha de Creación",
+        "dateModify": "Fecha de Modificación",
+        "source": "Origen",
+        "description": "Descripción",
+        "notClosed": "No cerrado"
+      },
+      "buttons": {
+        "back": "Atrás",
+        "edit": "Editar",
+        "backToList": "Volver a la Lista"
+      },
+      "loading": "Cargando detalles del trato...",
+      "error": {
+        "title": "Error al cargar el trato",
+        "retry": "Intentar de nuevo"
+      },
+      "notFound": {
+        "title": "Trato no encontrado",
+        "message": "Trato con ID {id} no encontrado"
+      }
     }
   }
 }

@@ -2,7 +2,7 @@
   "page": {
     "index": {
       "seo": {
-        "title": "Página Inicial"
+        "title": "Início"
       },
       "menu": {
         "main": "Adicionar Usuário"
@@ -10,6 +10,53 @@
       "message": {
         "title": "Ver novos negócios",
         "line1": "Remover usuário"
+      }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Negócio #{id}"
+      },
+      "sections": {
+        "basicInfo": "Informações Básicas",
+        "contacts": "Contatos",
+        "responsible": "Pessoas Responsáveis",
+        "dates": "Datas",
+        "additionalInfo": "Informações Adicionais"
+      },
+      "labels": {
+        "title": "Título",
+        "amount": "Valor",
+        "stage": "Estágio",
+        "probability": "Probabilidade",
+        "category": "Categoria",
+        "type": "Tipo",
+        "contact": "Contato",
+        "company": "Empresa",
+        "lead": "Lead",
+        "assignedTo": "Atribuído a",
+        "createdBy": "Criado por",
+        "modifiedBy": "Modificado por",
+        "beginDate": "Data de Início",
+        "closeDate": "Data de Fechamento",
+        "dateCreate": "Data de Criação",
+        "dateModify": "Data de Modificação",
+        "source": "Origem",
+        "description": "Descrição",
+        "notClosed": "Não fechado"
+      },
+      "buttons": {
+        "back": "Voltar",
+        "edit": "Editar",
+        "backToList": "Voltar para a Lista"
+      },
+      "loading": "Carregando detalhes do negócio...",
+      "error": {
+        "title": "Erro ao carregar o negócio",
+        "retry": "Tentar novamente"
+      },
+      "notFound": {
+        "title": "Negócio não encontrado",
+        "message": "Negócio com ID {id} não encontrado"
       }
     }
   }

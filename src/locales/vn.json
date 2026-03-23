@@ -2,14 +2,61 @@
   "page": {
     "index": {
       "seo": {
-        "title": "Trang Chủ"
+        "title": "Trang chủ"
       },
       "menu": {
-        "main": "Thêm Người Dùng"
+        "main": "Thêm người dùng"
       },
       "message": {
-        "title": "Xem giao dịch mới",
+        "title": "Xem các giao dịch mới",
         "line1": "Xóa người dùng"
+      }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Giao dịch #{id}"
+      },
+      "sections": {
+        "basicInfo": "Thông tin cơ bản",
+        "contacts": "Liên hệ",
+        "responsible": "Người phụ trách",
+        "dates": "Ngày tháng",
+        "additionalInfo": "Thông tin bổ sung"
+      },
+      "labels": {
+        "title": "Tiêu đề",
+        "amount": "Số tiền",
+        "stage": "Giai đoạn",
+        "probability": "Xác suất",
+        "category": "Danh mục",
+        "type": "Loại",
+        "contact": "Liên hệ",
+        "company": "Công ty",
+        "lead": "Khách hàng tiềm năng",
+        "assignedTo": "Chỉ định cho",
+        "createdBy": "Được tạo bởi",
+        "modifiedBy": "Được sửa đổi bởi",
+        "beginDate": "Ngày bắt đầu",
+        "closeDate": "Ngày kết thúc",
+        "dateCreate": "Ngày tạo",
+        "dateModify": "Ngày sửa đổi",
+        "source": "Nguồn",
+        "description": "Mô tả",
+        "notClosed": "Chưa đóng"
+      },
+      "buttons": {
+        "back": "Quay lại",
+        "edit": "Chỉnh sửa",
+        "backToList": "Quay lại Danh sách"
+      },
+      "loading": "Đang tải chi tiết giao dịch...",
+      "error": {
+        "title": "Lỗi khi tải giao dịch",
+        "retry": "Thử lại"
+      },
+      "notFound": {
+        "title": "Không tìm thấy giao dịch",
+        "message": "Không tìm thấy giao dịch với ID {id}"
       }
     }
   }

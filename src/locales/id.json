@@ -5,11 +5,58 @@
         "title": "Beranda"
       },
       "menu": {
-        "main": "Tambahkan Pengguna"
+        "main": "Tambah Pengguna"
       },
       "message": {
         "title": "Lihat kesepakatan baru",
         "line1": "Hapus pengguna"
+      }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Kesepakatan #{id}"
+      },
+      "sections": {
+        "basicInfo": "Informasi Dasar",
+        "contacts": "Kontak",
+        "responsible": "Penanggung Jawab",
+        "dates": "Tanggal",
+        "additionalInfo": "Informasi Tambahan"
+      },
+      "labels": {
+        "title": "Judul",
+        "amount": "Jumlah",
+        "stage": "Tahap",
+        "probability": "Probabilitas",
+        "category": "Kategori",
+        "type": "Tipe",
+        "contact": "Kontak",
+        "company": "Perusahaan",
+        "lead": "Lead",
+        "assignedTo": "Ditugaskan Kepada",
+        "createdBy": "Dibuat Oleh",
+        "modifiedBy": "Diubah Oleh",
+        "beginDate": "Tanggal Mulai",
+        "closeDate": "Tanggal Selesai",
+        "dateCreate": "Tanggal Dibuat",
+        "dateModify": "Tanggal Diubah",
+        "source": "Sumber",
+        "description": "Deskripsi",
+        "notClosed": "Belum ditutup"
+      },
+      "buttons": {
+        "back": "Kembali",
+        "edit": "Edit",
+        "backToList": "Kembali ke Daftar"
+      },
+      "loading": "Memuat detail kesepakatan...",
+      "error": {
+        "title": "Kesalahan memuat kesepakatan",
+        "retry": "Coba lagi"
+      },
+      "notFound": {
+        "title": "Kesepakatan tidak ditemukan",
+        "message": "Kesepakatan dengan ID {id} tidak ditemukan"
       }
     }
   }

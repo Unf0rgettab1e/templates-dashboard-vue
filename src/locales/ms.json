@@ -11,6 +11,53 @@
         "title": "Lihat tawaran baharu",
         "line1": "Buang pengguna"
       }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "Tawaran #{id}"
+      },
+      "sections": {
+        "basicInfo": "Maklumat Asas",
+        "contacts": "Kenalan",
+        "responsible": "Orang yang Bertanggungjawab",
+        "dates": "Tarikh",
+        "additionalInfo": "Maklumat Tambahan"
+      },
+      "labels": {
+        "title": "Tajuk",
+        "amount": "Jumlah",
+        "stage": "Peringkat",
+        "probability": "Kebarangkalian",
+        "category": "Kategori",
+        "type": "Jenis",
+        "contact": "Kenalan",
+        "company": "Syarikat",
+        "lead": "Pemimpin",
+        "assignedTo": "Ditugaskan Kepada",
+        "createdBy": "Dicipta Oleh",
+        "modifiedBy": "Diubahsuai Oleh",
+        "beginDate": "Tarikh Mula",
+        "closeDate": "Tarikh Tutup",
+        "dateCreate": "Tarikh Dicipta",
+        "dateModify": "Tarikh Diubahsuai",
+        "source": "Sumber",
+        "description": "Penerangan",
+        "notClosed": "Belum Ditutup"
+      },
+      "buttons": {
+        "back": "Kembali",
+        "edit": "Sunting",
+        "backToList": "Kembali ke Senarai"
+      },
+      "loading": "Memuatkan butiran tawaran...",
+      "error": {
+        "title": "Ralat memuatkan tawaran",
+        "retry": "Cuba lagi"
+      },
+      "notFound": {
+        "title": "Tawaran tidak ditemui",
+        "message": "Tawaran dengan ID {id} tidak ditemui"
+      }
     }
   }
 }

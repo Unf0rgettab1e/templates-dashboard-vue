@@ -11,6 +11,53 @@
         "title": "查看新交易",
         "line1": "移除用户"
       }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "交易 #{id}"
+      },
+      "sections": {
+        "basicInfo": "基础信息",
+        "contacts": "联系人",
+        "responsible": "负责人",
+        "dates": "日期",
+        "additionalInfo": "附加信息"
+      },
+      "labels": {
+        "title": "标题",
+        "amount": "金额",
+        "stage": "阶段",
+        "probability": "概率",
+        "category": "类别",
+        "type": "类型",
+        "contact": "联系人",
+        "company": "公司",
+        "lead": "线索",
+        "assignedTo": "分配给",
+        "createdBy": "创建人",
+        "modifiedBy": "修改人",
+        "beginDate": "开始日期",
+        "closeDate": "截止日期",
+        "dateCreate": "创建日期",
+        "dateModify": "修改日期",
+        "source": "来源",
+        "description": "描述",
+        "notClosed": "未关闭"
+      },
+      "buttons": {
+        "back": "返回",
+        "edit": "编辑",
+        "backToList": "返回列表"
+      },
+      "loading": "正在加载交易详情...",
+      "error": {
+        "title": "加载交易时出错",
+        "retry": "重试"
+      },
+      "notFound": {
+        "title": "交易未找到",
+        "message": "未找到ID为 {id} 的交易"
+      }
     }
   }
 }

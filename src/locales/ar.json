@@ -8,8 +8,55 @@
         "main": "إضافة مستخدم"
       },
       "message": {
-        "title": "شاهد الصفقات الجديدة",
+        "title": "عرض الصفقات الجديدة",
         "line1": "إزالة مستخدم"
+      }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "الصفقة #{id}"
+      },
+      "sections": {
+        "basicInfo": "المعلومات الأساسية",
+        "contacts": "جهات الاتصال",
+        "responsible": "الأشخاص المسؤولون",
+        "dates": "التواريخ",
+        "additionalInfo": "معلومات إضافية"
+      },
+      "labels": {
+        "title": "العنوان",
+        "amount": "المبلغ",
+        "stage": "المرحلة",
+        "probability": "الاحتمالية",
+        "category": "الفئة",
+        "type": "النوع",
+        "contact": "جهة الاتصال",
+        "company": "الشركة",
+        "lead": "الفرصة",
+        "assignedTo": "مُعيّن إلى",
+        "createdBy": "تم الإنشاء بواسطة",
+        "modifiedBy": "تم التعديل بواسطة",
+        "beginDate": "تاريخ البدء",
+        "closeDate": "تاريخ الإغلاق",
+        "dateCreate": "تاريخ الإنشاء",
+        "dateModify": "تاريخ التعديل",
+        "source": "المصدر",
+        "description": "الوصف",
+        "notClosed": "غير مغلقة"
+      },
+      "buttons": {
+        "back": "عودة",
+        "edit": "تعديل",
+        "backToList": "العودة إلى القائمة"
+      },
+      "loading": "جارٍ تحميل تفاصيل الصفقة...",
+      "error": {
+        "title": "خطأ في تحميل الصفقة",
+        "retry": "حاول مرة أخرى"
+      },
+      "notFound": {
+        "title": "الصفقة غير موجودة",
+        "message": "الصفقة ذات المعرف {id} غير موجودة"
       }
     }
   }

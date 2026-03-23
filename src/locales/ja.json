@@ -8,8 +8,55 @@
         "main": "ユーザーを追加"
       },
       "message": {
-        "title": "新しい取引を見る",
+        "title": "新規案件を確認",
         "line1": "ユーザーを削除"
+      }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "案件 #{id}"
+      },
+      "sections": {
+        "basicInfo": "基本情報",
+        "contacts": "連絡先",
+        "responsible": "担当者",
+        "dates": "日付",
+        "additionalInfo": "追加情報"
+      },
+      "labels": {
+        "title": "タイトル",
+        "amount": "金額",
+        "stage": "ステージ",
+        "probability": "確率",
+        "category": "カテゴリー",
+        "type": "タイプ",
+        "contact": "連絡先",
+        "company": "会社",
+        "lead": "リード",
+        "assignedTo": "担当者",
+        "createdBy": "作成者",
+        "modifiedBy": "更新者",
+        "beginDate": "開始日",
+        "closeDate": "完了予定日",
+        "dateCreate": "作成日",
+        "dateModify": "更新日",
+        "source": "ソース",
+        "description": "説明",
+        "notClosed": "未完了"
+      },
+      "buttons": {
+        "back": "戻る",
+        "edit": "編集",
+        "backToList": "一覧に戻る"
+      },
+      "loading": "案件の詳細を読み込み中...",
+      "error": {
+        "title": "案件の読み込みエラー",
+        "retry": "再試行"
+      },
+      "notFound": {
+        "title": "案件が見つかりません",
+        "message": "ID {id} の案件が見つかりません"
       }
     }
   }

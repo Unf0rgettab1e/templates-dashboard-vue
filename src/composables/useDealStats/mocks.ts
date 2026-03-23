@@ -1,11 +1,11 @@
-import type { DataRecord, Period, Range, Sale, Stat } from '../../types'
+import type { DataRecord, DealDetails, Period, Range, Sale, Stat } from '../../types'
 import { randomFrom, randomInt } from '../../utils'
 import { formatCurrency } from './formatters'
 import ContactIcon from '@bitrix24/b24icons-vue/outline/ContactIcon'
 import GraphsDiagramIcon from '@bitrix24/b24icons-vue/outline/GraphsDiagramIcon'
 import WalletIcon from '@bitrix24/b24icons-vue/outline/WalletIcon'
 import ShoppingCartIcon from '@bitrix24/b24icons-vue/outline/ShoppingCartIcon'
-import {getDatesByPeriod} from "./helpers.ts";
+import {getDatesByPeriod} from "./helpers.ts"
 
 /**
  * Generates mock data for statistics cards.
@@ -123,10 +123,75 @@ export function generateMockSales(currency: string): Sale[] {
       status: stageSemanticId === 'P' ? 'processing' : stageSemanticId === 'S' ? 'success' : 'failed',
       title: randomFrom(sampleTitles),
       amount: randomInt(100, 1000),
-      currencyId: currency
+      currencyId: currency,
+      detailsPath: `/deal/${4600 - i}`
     })
   }
 
   // Sort by start date (newest to oldest)
   return sales.sort((a, b) => new Date(b.begindate).getTime() - new Date(a.begindate).getTime())
+}
+
+/**
+ * Generates mock details for a specific deal.
+ *
+ * @param id - Deal ID
+ * @param currency - Currency code
+ * @returns DealDetails object with extended fields
+ */
+export function generateMockDealDetails(id: number, currency: string): DealDetails {
+  const currentDate = new Date()
+  const hoursAgo = randomInt(2, 48)
+  const begindate = new Date(currentDate.getTime() - hoursAgo * 3600000)
+  const dateClose = new Date(currentDate.getTime() - (hoursAgo - 1) * 3600000)
+  const stageSemanticId = randomFrom<'P' | 'S' | 'F'>(['P', 'S', 'F'])
+
+  const sampleTitles = [
+    'Hoodie Pants Deal',
+    'Hoodie Vest Deal',
+    'Vest Pants Deal',
+    'T-shirt Vest Deal',
+    'Belt Pants Deal'
+  ]
+  const stageIds = ['PREPARATION', 'EXECUTING', 'FINAL_INVOICE', 'WON', 'LOST']
+  const categoryIds = ['0', '1', '2']
+  const typeIds = ['SALE', 'COMPLEX', 'SERVICE']
+  const assignedNames = ['John Smith', 'Alice Johnson', 'Bob Brown', 'Carol Davis', 'Eve Wilson']
+  const sources = ['WEB', 'EMAIL', 'PHONE', 'RECOMMENDATION', 'OTHER']
+  const sourceDescriptions = ['Website form', 'Email campaign', 'Phone call', 'Referral', 'Other channel']
+
+  const assignedById = randomInt(1, 100)
+  const contactId = randomInt(1000, 2000)
+  const companyId = randomInt(5000, 6000)
+  const leadId = randomInt(3000, 4000)
+  const createdById = randomInt(1, 100)
+  const modifiedById = randomInt(1, 100)
+
+  return {
+    id,
+    begindate: begindate.toISOString(),
+    closedate: stageSemanticId === 'P' ? null : dateClose.toISOString(),
+    stageSemanticId,
+    status: stageSemanticId === 'P' ? 'processing' : stageSemanticId === 'S' ? 'success' : 'failed',
+    title: randomFrom(sampleTitles),
+    amount: randomInt(100, 1000),
+    currencyId: currency,
+    detailsPath: `/deal/${id}`,
+    stageId: randomFrom(stageIds),
+    categoryId: randomFrom(categoryIds),
+    typeId: randomFrom(typeIds),
+    probability: randomInt(0, 100),
+    assignedById,
+    assignedByName: randomFrom(assignedNames),
+    contactId,
+    companyId,
+    leadId,
+    description: 'This is a mock deal description. It includes details about the products or services being sold.',
+    dateCreate: new Date(currentDate.getTime() - (hoursAgo + 10) * 3600000).toISOString(),
+    dateModify: new Date(currentDate.getTime() - (hoursAgo - 1) * 3600000).toISOString(),
+    createdById,
+    modifiedById,
+    sourceId: randomFrom(sources),
+    sourceDescription: randomFrom(sourceDescriptions)
+  }
 }

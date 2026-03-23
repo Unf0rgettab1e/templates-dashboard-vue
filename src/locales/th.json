@@ -11,6 +11,53 @@
         "title": "ดูดีลใหม่",
         "line1": "ลบผู้ใช้"
       }
+    },
+    "dealDetails": {
+      "seo": {
+        "title": "ดีล #{id}"
+      },
+      "sections": {
+        "basicInfo": "ข้อมูลพื้นฐาน",
+        "contacts": "ผู้ติดต่อ",
+        "responsible": "ผู้รับผิดชอบ",
+        "dates": "วันที่",
+        "additionalInfo": "ข้อมูลเพิ่มเติม"
+      },
+      "labels": {
+        "title": "หัวข้อ",
+        "amount": "จำนวนเงิน",
+        "stage": "ขั้นตอน",
+        "probability": "ความน่าจะเป็น",
+        "category": "หมวดหมู่",
+        "type": "ประเภท",
+        "contact": "ผู้ติดต่อ",
+        "company": "บริษัท",
+        "lead": "ลีด",
+        "assignedTo": "มอบหมายให้",
+        "createdBy": "สร้างโดย",
+        "modifiedBy": "แก้ไขโดย",
+        "beginDate": "วันที่เริ่มต้น",
+        "closeDate": "วันที่ปิด",
+        "dateCreate": "วันที่สร้าง",
+        "dateModify": "วันที่แก้ไข",
+        "source": "แหล่งที่มา",
+        "description": "คำอธิบาย",
+        "notClosed": "ยังไม่ปิด"
+      },
+      "buttons": {
+        "back": "ย้อนกลับ",
+        "edit": "แก้ไข",
+        "backToList": "กลับสู่รายการ"
+      },
+      "loading": "กำลังโหลดรายละเอียดดีล...",
+      "error": {
+        "title": "ข้อผิดพลาดในการโหลดดีล",
+        "retry": "ลองอีกครั้ง"
+      },
+      "notFound": {
+        "title": "ไม่พบดีล",
+        "message": "ไม่พบดีลที่มี ID {id}"
+      }
     }
   }
 }
