@@ -1,6 +1,8 @@
 ---
-globs: src/pages/**/*.vue
+paths:
+  - "src/pages/**/*.vue"
 ---
+
 # Конвенции страниц
 
 - Файловая маршрутизация: файл в `src/pages/` = маршрут (пример: `analytics.vue` → `/analytics`)

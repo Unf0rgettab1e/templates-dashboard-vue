@@ -1,6 +1,8 @@
 ---
-globs: src/**/*.vue
+paths:
+  - "src/**/*.vue"
 ---
+
 # Vue SFC конвенции
 
 - Всегда `<script setup lang="ts">`, порядок блоков: `<script>` → `<template>` → `<style>` (если есть)

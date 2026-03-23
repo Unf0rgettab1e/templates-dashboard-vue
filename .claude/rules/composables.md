@@ -1,6 +1,8 @@
 ---
-globs: src/composables/**
+paths:
+  - "src/composables/**"
 ---
+
 # Конвенции composables
 
 - Именование: `use{Name}.ts` (простые) или `use{Name}/index.ts` + вспомогательные файлы (`api.ts`, `mocks.ts`, `formatters.ts`, `helpers.ts`) для сложных

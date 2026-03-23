@@ -1,6 +1,9 @@
 ---
-globs: src/**/*.ts, src/**/*.vue
+paths:
+  - "src/**/*.ts"
+  - "src/**/*.vue"
 ---
+
 # Интеграция с Bitrix24
 
 - SDK инициализируется в `src/composables/useB24.ts` — не дублировать инициализацию
